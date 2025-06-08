@@ -1,1 +1,1 @@
-Welcome to the PineappleTerminal wiki!
+Read intro to continue
